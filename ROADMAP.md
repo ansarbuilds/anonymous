@@ -7,20 +7,20 @@
 
 ---
 
-## Phase 1: Weekend MVP (Live Stream-Ready)
+## Phase 1: Weekend MVP (Live Stream-Ready) *(Complete)*
 Goal: Go live on YouTube playing Warzone on PS5 with a rock-solid 60 FPS expressive mask.
 
-- [ ] Scaffold Vite + React + TypeScript + Three.js + `@mediapipe/tasks-vision`
-- [ ] Implement `FaceTracker` with GPU delegate (`478` landmarks + `4x4` pose matrix + `52` ARKit blendshapes)
-- [ ] Implement **One Euro Filter** for silky-smooth head tracking with zero micro-jitter
-- [ ] Build Three.js `SceneManager` with invisible **Head Occlusion Mesh** and webcam-matched lighting
-- [ ] Ship 3 built-in expressive masks:
-  - [ ] **Web-Slinger** (full wrap + mechanical white lenses reacting to `eyeSquint`, `eyeWide`, `eyeBlink`, `browDown`)
-  - [ ] **Night Cowl** (upper armored cowl + ears + brow scowl, leaving real mouth visible)
-  - [ ] **Tactical Skull** (Warzone-inspired skull mask with live `jawOpen` movement)
-- [ ] Add drag-and-drop **Custom `.glb` / `.gltf` Mask Loader** with scale/offset/rotation sliders
-- [ ] Implement **Local WebRTC OBS Bridge** (`/obs` Browser Source route + localhost WebSocket signaling + `playoutDelayHint = 0`)
-- [ ] Add Studio HUD: mask switcher, calibration sliders, chroma-key toggle, FPS/latency badge, 1-click Copy OBS URL
+- [x] Scaffold Vite + React + TypeScript + Three.js + `@mediapipe/tasks-vision`
+- [x] Implement `FaceTracker` with GPU delegate (`478` landmarks + `4x4` pose matrix + `52` ARKit blendshapes)
+- [x] Implement **One Euro Filter** for silky-smooth head tracking with zero micro-jitter
+- [x] Build Three.js `SceneManager` with invisible **Head Occlusion Mesh** and webcam-matched lighting
+- [x] Ship 3 built-in expressive masks:
+  - [x] **Web-Slinger** (full wrap + mechanical white lenses reacting to `eyeSquint`, `eyeWide`, `eyeBlink`, `browDown`)
+  - [x] **Night Cowl** (upper armored cowl + ears + brow scowl, leaving real mouth visible)
+  - [x] **Tactical Skull** (Warzone-inspired skull mask with live `jawOpen` movement)
+- [x] Add drag-and-drop **Custom `.glb` / `.gltf` Mask Loader** with scale/offset/rotation sliders
+- [x] Implement **Local WebRTC OBS Bridge** (`/obs` Browser Source route + localhost WebSocket signaling + `playoutDelayHint = 0`)
+- [x] Add Studio HUD: mask switcher, calibration sliders, chroma-key toggle, FPS/latency badge, 1-click Copy OBS URL
 
 ---
 
